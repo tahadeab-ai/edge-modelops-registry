@@ -1,32 +1,43 @@
 # Edge ModelOps Registry
 
-Centralized, multi-project ModelOps & OTA Model Delivery Registry serving Taha's edge and on-device applications (`silent-exec`, `aravision-ai`, `shelf-pulse-ai`, `yolo11-vision-studio`, `ai-road-damage-detection`).
+[![CI](https://github.com/tahadeab-ai/edge-modelops-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab-ai/edge-modelops-registry/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/tahadeab-ai/edge-modelops-registry?label=release)](https://github.com/tahadeab-ai/edge-modelops-registry/releases)
+
+Centralized, multi-project ModelOps & OTA Model Delivery Registry serving Taha's edge and on-device AI applications (`silent-exec`, `aravision-ai`, `shelf-pulse-ai`, `yolo11-vision-studio`, `ai-road-damage-detection`).
 
 ## Architecture
 
-- **`schemas/manifest.schema.json`**: JSON Schema (Draft 2020-12) defining the strict OTA contract.
-- **`registry/sources.yaml`**: Declarative catalog of Hugging Face model repositories, target apps, quantization, and runtime metadata.
-- **`scripts/sync_manifest.py`**: Queries the Hugging Face Hub API for exact `hf_revision`, `size_bytes`, and `sha256` without downloading large weights, validates against the schema, and writes `registry/manifest.json` + per-app OTA feeds in `registry/feeds/<app>.json`.
-- **`scripts/verify_links.py`**: HTTP `HEAD` smoke test verifying every `download_url` resolves cleanly and matches `size_bytes`.
-- **`clients/`**: Lightweight Kotlin (`OtaModelFetcher.kt`) and Python (`fetch_model.py`) reference helpers.
+```mermaid
+flowchart LR
+    HF["Hugging Face Hub<br/>(LFS SHA-256 & Sizes)"] -->|"sync_manifest.py<br/>verify_links.py"| GHA["GitHub Actions<br/>(CI & OTA Sync)"]
+    GHA -->|"Schema-validated"| REG["registry/manifest.json<br/>& registry/feeds/*.json"]
+    REG -->|"Raw HTTPS + SHA-256"| CLIENTS["Android (OtaModelFetcher.kt)<br/>Python (fetch_model.py)"]
+```
 
-## Raw GitHub OTA Feed URLs
+## Verified Model Catalog
 
-- `silent-exec`: `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/silent-exec.json`
-- `aravision-ai`: `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/aravision-ai.json`
-- `shelf-pulse-ai`: `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/shelf-pulse-ai.json`
-- `yolo11-vision-studio`: `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/yolo11-vision-studio.json`
+| ID | Version | Family | Format | Artifacts & Sizes | Target Apps | HF Repo |
+|---|---|---|---|---|---|---|
+| `ara-reason-qwen3-1.7b-grpo` | `1.1.0` | `llm` | `gguf` | `Q4_K_M` (1.03 GB), `Q8_0` (1.71 GB) | `silent-exec` | [tahadhiab/ara-reason-qwen3-1.7b-grpo](https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo) |
+| `aradegdoc-vlm-2b` | `2.0.1` | `vlm` | `gguf` | `Q4_K_M` (1.20 GB), `Q8_0` (1.87 GB), `mmproj` (637.3 MB), `lora` (20.8 MB) | `aravision-ai`, `silent-exec` | [tahadhiab/aradegdoc-vlm-gguf](https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf) |
+| `shelf-pulse-ncnn` | `2.4.0` | `vision` | `ncnn` | `model.ncnn.bin` (4.94 MB), `model.ncnn.param` (21.2 KB) | `shelf-pulse-ai`, `yolo11-vision-studio` | [tahadhiab/shelf-pulse-ai](https://huggingface.co/tahadhiab/shelf-pulse-ai) |
 
-## Registered Models
+## Direct Raw OTA Feed URLs
 
-| ID | Family | Format | Target Apps | HF Repo | Status |
-|---|---|---|---|---|---|
-| `ara-reason-qwen3-1.7b-grpo` | `llm` | `gguf` | `silent-exec` | `tahadhiab/ara-reason-qwen3-1.7b-grpo` | `verified` |
-| `aradegdoc-vlm-2b` | `vlm` | `gguf` | `aravision-ai`, `silent-exec` | `tahadhiab/aradegdoc-vlm-gguf` | `verified` |
-| `shelf-pulse-ncnn` | `vision` | `ncnn` | `shelf-pulse-ai`, `yolo11-vision-studio` | `tahadhiab/shelf-pulse-ai` | `verified` |
+| App Slug | OTA Feed URL |
+|---|---|
+| `silent-exec` | `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/silent-exec.json` |
+| `aravision-ai` | `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/aravision-ai.json` |
+| `shelf-pulse-ai` | `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/shelf-pulse-ai.json` |
+| `yolo11-vision-studio` | `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/yolo11-vision-studio.json` |
 
-## Adding a New Model
+## How to Add a Model
 
-1. Add the model entry to `registry/sources.yaml`.
+1. Add the model entry to [`registry/sources.yaml`](registry/sources.yaml).
 2. Run `python scripts/sync_manifest.py` to update `registry/manifest.json` and `registry/feeds/*.json`.
 3. Run `python scripts/verify_links.py` and `pytest -v`.
+
+## License
+
+Licensed under the [Apache-2.0 License](LICENSE).

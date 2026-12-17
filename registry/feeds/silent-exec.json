@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T10:34:02+00:00",
+  "generated_at": "2026-12-17T11:49:36+00:00",
   "app": "silent-exec",
   "models": [
     {
       "id": "ara-reason-qwen3-1.7b-grpo",
       "name": "AraReason Qwen3 1.7B GRPO",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "family": "llm",
       "format": "gguf",
       "target_apps": [
@@ -40,7 +40,7 @@
     {
       "id": "aradegdoc-vlm-2b",
       "name": "AraDegDoc VLM 2B (GGUF + mmproj + LoRA)",
-      "version": "1.0.0",
+      "version": "2.0.1",
       "family": "vlm",
       "format": "gguf",
       "target_apps": [

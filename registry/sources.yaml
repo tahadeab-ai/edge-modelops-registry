@@ -3,7 +3,7 @@ schema_version: "1.0.0"
 models:
   - id: ara-reason-qwen3-1.7b-grpo
     name: AraReason Qwen3 1.7B GRPO
-    version: "1.0.0"
+    version: "1.1.0"
     family: llm
     format: gguf
     target_apps:
@@ -23,7 +23,7 @@ models:
 
   - id: aradegdoc-vlm-2b
     name: AraDegDoc VLM 2B (GGUF + mmproj + LoRA)
-    version: "1.0.0"
+    version: "2.0.1"
     family: vlm
     format: gguf
     target_apps:
@@ -48,7 +48,7 @@ models:
 
   - id: shelf-pulse-ncnn
     name: ShelfPulse Retail Detector (NCNN)
-    version: "1.0.0"
+    version: "2.4.0"
     family: vision
     format: ncnn
     target_apps:
