@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-17T10:34:02+00:00",
+  "models": [
+    {
+      "id": "ara-reason-qwen3-1.7b-grpo",
+      "name": "AraReason Qwen3 1.7B GRPO",
+      "version": "1.0.0",
+      "family": "llm",
+      "format": "gguf",
+      "target_apps": [
+        "silent-exec"
+      ],
+      "hf_repo": "tahadhiab/ara-reason-qwen3-1.7b-grpo",
+      "hf_revision": "270ca0d37c6c18bfd620ab67bf52ac2ffa2bc44c",
+      "quant": "Q4_K_M / Q8_0",
+      "min_ram_mb": 2048,
+      "context_length": 4096,
+      "prompt_template": "chatml",
+      "license": "Apache-2.0",
+      "status": "verified",
+      "artifacts": [
+        {
+          "filename": "ara-reason-qwen3-1.7b-grpo-Q4_K_M.gguf",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo/resolve/270ca0d37c6c18bfd620ab67bf52ac2ffa2bc44c/ara-reason-qwen3-1.7b-grpo-Q4_K_M.gguf",
+          "size_bytes": 1107414976,
+          "sha256": "eaf357f0109f9562a8a23e2d251840d18648c816332f0854adacb36d0d987094"
+        },
+        {
+          "filename": "ara-reason-qwen3-1.7b-grpo-Q8_0.gguf",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo/resolve/270ca0d37c6c18bfd620ab67bf52ac2ffa2bc44c/ara-reason-qwen3-1.7b-grpo-Q8_0.gguf",
+          "size_bytes": 1834432448,
+          "sha256": "19d48d8781cc1d83503b68153610e0460109d641fdcbf3804461df0033747d8b"
+        }
+      ]
+    },
+    {
+      "id": "aradegdoc-vlm-2b",
+      "name": "AraDegDoc VLM 2B (GGUF + mmproj + LoRA)",
+      "version": "1.0.0",
+      "family": "vlm",
+      "format": "gguf",
+      "target_apps": [
+        "aravision-ai",
+        "silent-exec"
+      ],
+      "hf_repo": "tahadhiab/aradegdoc-vlm-gguf",
+      "hf_revision": "084f1a2a62e0ddee34965a3ff3e18e0f503ef669",
+      "quant": "Q4_K_M / Q8_0 / F16",
+      "min_ram_mb": 3072,
+      "context_length": 4096,
+      "prompt_template": "qwen2_vl",
+      "license": "Apache-2.0",
+      "status": "verified",
+      "artifacts": [
+        {
+          "filename": "aradegdoc-vlm-2b-Q4_K_M.gguf",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/aradegdoc-vlm-2b-Q4_K_M.gguf",
+          "size_bytes": 1285213152,
+          "sha256": "94b1aef6396ac150059938063e679c28d2a1edf11dfe12954912a5cb81ebeb48"
+        },
+        {
+          "filename": "aradegdoc-vlm-2b-Q8_0.gguf",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/aradegdoc-vlm-2b-Q8_0.gguf",
+          "size_bytes": 2012015584,
+          "sha256": "7ed9a76ae2b8a51ad7e5a50c018fb95062e26438414a8e3a35b1f3e20003af80"
+        },
+        {
+          "filename": "mmproj-aradegdoc-vlm-2b-f16.gguf",
+          "role": "mmproj",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/mmproj-aradegdoc-vlm-2b-f16.gguf",
+          "size_bytes": 668226592,
+          "sha256": "b556f18de1239d806dd91fea86df385d17951a682e6455e5b1e75554c7eb1bf2"
+        },
+        {
+          "filename": "aradegdoc-vlm-2b-lora-f16.gguf",
+          "role": "lora",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/aradegdoc-vlm-2b-lora-f16.gguf",
+          "size_bytes": 21836800,
+          "sha256": "064b0b3134d0398bb4c3beb0d56c308054596b2f62bc39cdad365bcbc002faed"
+        }
+      ]
+    },
+    {
+      "id": "shelf-pulse-ncnn",
+      "name": "ShelfPulse Retail Detector (NCNN)",
+      "version": "1.0.0",
+      "family": "vision",
+      "format": "ncnn",
+      "target_apps": [
+        "shelf-pulse-ai",
+        "yolo11-vision-studio"
+      ],
+      "hf_repo": "tahadhiab/shelf-pulse-ai",
+      "hf_revision": "27a67e1e47b843620d5fee16a79359d0050770f7",
+      "quant": "FP16",
+      "min_ram_mb": 256,
+      "context_length": null,
+      "prompt_template": null,
+      "license": "Apache-2.0",
+      "status": "verified",
+      "artifacts": [
+        {
+          "filename": "model.ncnn.bin",
+          "role": "bin",
+          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/27a67e1e47b843620d5fee16a79359d0050770f7/model.ncnn.bin",
+          "size_bytes": 5180776,
+          "sha256": "18e0f8d1fc7e4835796ad6c0c38da990adf109c6bd5f7b9f75a41012da9ad394"
+        },
+        {
+          "filename": "model.ncnn.param",
+          "role": "param",
+          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/27a67e1e47b843620d5fee16a79359d0050770f7/model.ncnn.param",
+          "size_bytes": 21712,
+          "sha256": "de23d8459a0e0b280b33a2ff4e68758f8daa3563960f355cdf6a362908ab53d1"
+        }
+      ]
+    }
+  ]
+}

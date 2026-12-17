@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-17T10:34:02+00:00",
+  "app": "aravision-ai",
+  "models": [
+    {
+      "id": "aradegdoc-vlm-2b",
+      "name": "AraDegDoc VLM 2B (GGUF + mmproj + LoRA)",
+      "version": "1.0.0",
+      "family": "vlm",
+      "format": "gguf",
+      "target_apps": [
+        "aravision-ai",
+        "silent-exec"
+      ],
+      "hf_repo": "tahadhiab/aradegdoc-vlm-gguf",
+      "hf_revision": "084f1a2a62e0ddee34965a3ff3e18e0f503ef669",
+      "quant": "Q4_K_M / Q8_0 / F16",
+      "min_ram_mb": 3072,
+      "context_length": 4096,
+      "prompt_template": "qwen2_vl",
+      "license": "Apache-2.0",
+      "status": "verified",
+      "artifacts": [
+        {
+          "filename": "aradegdoc-vlm-2b-Q4_K_M.gguf",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/aradegdoc-vlm-2b-Q4_K_M.gguf",
+          "size_bytes": 1285213152,
+          "sha256": "94b1aef6396ac150059938063e679c28d2a1edf11dfe12954912a5cb81ebeb48"
+        },
+        {
+          "filename": "aradegdoc-vlm-2b-Q8_0.gguf",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/aradegdoc-vlm-2b-Q8_0.gguf",
+          "size_bytes": 2012015584,
+          "sha256": "7ed9a76ae2b8a51ad7e5a50c018fb95062e26438414a8e3a35b1f3e20003af80"
+        },
+        {
+          "filename": "mmproj-aradegdoc-vlm-2b-f16.gguf",
+          "role": "mmproj",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/mmproj-aradegdoc-vlm-2b-f16.gguf",
+          "size_bytes": 668226592,
+          "sha256": "b556f18de1239d806dd91fea86df385d17951a682e6455e5b1e75554c7eb1bf2"
+        },
+        {
+          "filename": "aradegdoc-vlm-2b-lora-f16.gguf",
+          "role": "lora",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/084f1a2a62e0ddee34965a3ff3e18e0f503ef669/aradegdoc-vlm-2b-lora-f16.gguf",
+          "size_bytes": 21836800,
+          "sha256": "064b0b3134d0398bb4c3beb0d56c308054596b2f62bc39cdad365bcbc002faed"
+        }
+      ]
+    }
+  ]
+}
