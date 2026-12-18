@@ -32,6 +32,23 @@ flowchart LR
 | `shelf-pulse-ai` | `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/shelf-pulse-ai.json` |
 | `yolo11-vision-studio` | `https://raw.githubusercontent.com/tahadeab-ai/edge-modelops-registry/main/registry/feeds/yolo11-vision-studio.json` |
 
+For production clients that require immutable, version-pinned feeds, prefer tagged GitHub Release assets:
+`https://github.com/tahadeab-ai/edge-modelops-registry/releases/download/<tag>/<asset>` (for example, `manifest.json`, `manifest.json.sig`, or `<app-slug>.json`).
+
+## Manifest Signature Verification (Ed25519)
+
+Release workflows optionally sign `registry/manifest.json` with an Ed25519 private key (`MANIFEST_SIGNING_KEY` secret) and publish `manifest.json.sig` as a release asset. Consumers can verify the manifest against the repository's Ed25519 public key:
+
+```bash
+python scripts/verify_manifest_signature.py verify \
+  --manifest registry/manifest.json \
+  --sig registry/manifest.json.sig \
+  --pub-file path/to/manifest-public-key.pem \
+  --require-signature
+```
+
+In `--require-signature` mode, verification fails closed if the signature or public key is missing, malformed, or does not match the manifest bytes.
+
 ## How to Add a Model
 
 1. Add the model entry to [`registry/sources.yaml`](registry/sources.yaml).
