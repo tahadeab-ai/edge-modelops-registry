@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T18:49:50+00:00",
+  "generated_at": "2026-12-18T19:19:03+00:00",
   "models": [
     {
       "id": "ara-reason-qwen3-1.7b-grpo",
@@ -151,6 +151,96 @@
           "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/9ebfed3cd2daaa7808031113275c8cc0bc27284b/yolo11n_int8.tflite",
           "size_bytes": 3169867,
           "sha256": "c9e96a6c569aa28116ebd639bd7aa2d21f7239d84e74a717e3a0c08996a23595"
+        }
+      ]
+    },
+    {
+      "id": "yolo11-ncnn-mobile-suite",
+      "name": "YOLO11n NCNN Mobile Suite (Detect / Seg / Pose / Cls / OBB)",
+      "version": "1.0.0",
+      "family": "vision",
+      "format": "ncnn",
+      "target_apps": [
+        "yolo11-vision-studio"
+      ],
+      "hf_repo": "tahadhiab/yolo11-ncnn-mobile-suite",
+      "hf_revision": "c64d2166dc23016ae9b1a2cd0b1761632a21da4b",
+      "quant": "FP16",
+      "min_ram_mb": 256,
+      "context_length": null,
+      "prompt_template": null,
+      "license": "AGPL-3.0",
+      "status": "verified",
+      "artifacts": [
+        {
+          "filename": "yolo11n.ncnn.bin",
+          "role": "bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n.ncnn.bin",
+          "size_bytes": 5249340,
+          "sha256": "2e1b06fa4210739a71d0bf3132e2f6560e46281e8e071292f2857b3bda726285"
+        },
+        {
+          "filename": "yolo11n.ncnn.param",
+          "role": "param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n.ncnn.param",
+          "size_bytes": 21413,
+          "sha256": "3e928cc8b0718835af46d04c01266705c8a430159d0e48739549a873e7294ec1"
+        },
+        {
+          "filename": "yolo11n_seg.ncnn.bin",
+          "role": "bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_seg.ncnn.bin",
+          "size_bytes": 5755248,
+          "sha256": "454969047fcc4dd0ff45b9da019cce1ba4b155b15eb281a27816e769528b1aef"
+        },
+        {
+          "filename": "yolo11n_seg.ncnn.param",
+          "role": "param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_seg.ncnn.param",
+          "size_bytes": 23975,
+          "sha256": "89cf2e5c5a27a465341e3f16df83a70507b9ec3e6d61253af756e7b86d4292a2"
+        },
+        {
+          "filename": "yolo11n_pose.ncnn.bin",
+          "role": "bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_pose.ncnn.bin",
+          "size_bytes": 5749984,
+          "sha256": "72f7a8f904f5700d92cf0347ee40c4303f0a2a9d0b979d0d9f2df09d6d066fa4"
+        },
+        {
+          "filename": "yolo11n_pose.ncnn.param",
+          "role": "param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_pose.ncnn.param",
+          "size_bytes": 23306,
+          "sha256": "91fe98afa919fb683777bce60ccd2727da942e6ef04d291a4364200e0e2b7f58"
+        },
+        {
+          "filename": "yolo11n_cls.ncnn.bin",
+          "role": "bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_cls.ncnn.bin",
+          "size_bytes": 5626368,
+          "sha256": "81b987ba70aac17fd15ebf10d7111516703c9f196507538b67247b1188ced9b1"
+        },
+        {
+          "filename": "yolo11n_cls.ncnn.param",
+          "role": "param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_cls.ncnn.param",
+          "size_bytes": 9864,
+          "sha256": "98dc4119586b2976a269a3b6d7ee0ca19a2b86b899d235045645aaf39aef77cc"
+        },
+        {
+          "filename": "yolo11n_obb.ncnn.bin",
+          "role": "bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_obb.ncnn.bin",
+          "size_bytes": 5329696,
+          "sha256": "5f381f7bf460b9128bc96a4e9393a9dd6da0196cf65d790ce107e74cff6884d6"
+        },
+        {
+          "filename": "yolo11n_obb.ncnn.param",
+          "role": "param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_obb.ncnn.param",
+          "size_bytes": 23295,
+          "sha256": "3b9d5ee4734218279bc3a5fe1532341b277a297d5e02dba8d01eed2c50114329"
         }
       ]
     }
