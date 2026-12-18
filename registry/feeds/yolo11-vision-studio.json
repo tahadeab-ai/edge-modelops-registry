@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T11:49:36+00:00",
+  "generated_at": "2026-12-18T18:49:50+00:00",
   "app": "yolo11-vision-studio",
   "models": [
     {
@@ -14,7 +14,7 @@
         "yolo11-vision-studio"
       ],
       "hf_repo": "tahadhiab/shelf-pulse-ai",
-      "hf_revision": "27a67e1e47b843620d5fee16a79359d0050770f7",
+      "hf_revision": "505ffd1380a485f6ca43ba7429491cfaeadce137",
       "quant": "FP16",
       "min_ram_mb": 256,
       "context_length": null,
@@ -25,14 +25,14 @@
         {
           "filename": "model.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/27a67e1e47b843620d5fee16a79359d0050770f7/model.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/505ffd1380a485f6ca43ba7429491cfaeadce137/model.ncnn.bin",
           "size_bytes": 5180776,
           "sha256": "18e0f8d1fc7e4835796ad6c0c38da990adf109c6bd5f7b9f75a41012da9ad394"
         },
         {
           "filename": "model.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/27a67e1e47b843620d5fee16a79359d0050770f7/model.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/505ffd1380a485f6ca43ba7429491cfaeadce137/model.ncnn.param",
           "size_bytes": 21712,
           "sha256": "de23d8459a0e0b280b33a2ff4e68758f8daa3563960f355cdf6a362908ab53d1"
         }

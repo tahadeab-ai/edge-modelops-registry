@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18T18:49:50+00:00",
+  "app": "ai-road-damage-detection",
+  "models": [
+    {
+      "id": "velopath-road-damage-yolo11",
+      "name": "VeloPath / RoadGuard AI YOLO11n Road Damage (TFLite)",
+      "version": "1.1.1",
+      "family": "vision",
+      "format": "tflite",
+      "target_apps": [
+        "ai-road-damage-detection"
+      ],
+      "hf_repo": "tahadhiab/velopath-road-damage-yolo11",
+      "hf_revision": "9ebfed3cd2daaa7808031113275c8cc0bc27284b",
+      "quant": "FP16 / INT8",
+      "min_ram_mb": 128,
+      "context_length": null,
+      "prompt_template": null,
+      "license": "Apache-2.0",
+      "status": "verified",
+      "artifacts": [
+        {
+          "filename": "road_damage_yolo11n_float16.tflite",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/9ebfed3cd2daaa7808031113275c8cc0bc27284b/road_damage_yolo11n_float16.tflite",
+          "size_bytes": 3253707,
+          "sha256": "bd6b503facc461b230096a20efd60cabb71a3c1361f6d80e1c640f17a8fea805"
+        },
+        {
+          "filename": "yolo11n_int8.tflite",
+          "role": "weights",
+          "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/9ebfed3cd2daaa7808031113275c8cc0bc27284b/yolo11n_int8.tflite",
+          "size_bytes": 3169867,
+          "sha256": "c9e96a6c569aa28116ebd639bd7aa2d21f7239d84e74a717e3a0c08996a23595"
+        }
+      ]
+    }
+  ]
+}
