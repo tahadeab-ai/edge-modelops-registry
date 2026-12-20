@@ -23,14 +23,13 @@ models:
 
   - id: aradegdoc-vlm-2b
     name: AraDegDoc VLM 2B (GGUF + mmproj + LoRA)
-    version: "2.1.1"
+    version: "2.0.1"
     family: vlm
     format: gguf
     target_apps:
       - aravision-ai
       - silent-exec
     hf_repo: tahadhiab/aradegdoc-vlm-gguf
-    hf_revision: v2.1.1
     quant: Q4_K_M / Q8_0 / F16
     min_ram_mb: 3072
     context_length: 4096
@@ -40,20 +39,12 @@ models:
     artifacts:
       - filename: aradegdoc-vlm-2b-Q4_K_M.gguf
         role: weights
-        size_bytes: 1285213152
-        sha256: 8ff02f88297a98277fcdd1e24de189a2dc4374ab64f7a30d8d6e8e8523de0839
       - filename: aradegdoc-vlm-2b-Q8_0.gguf
         role: weights
-        size_bytes: 2012015584
-        sha256: f9a2c78718c2ddff6e3718b4db5590aad0edfffaf78aa6b10feead49da883c22
       - filename: mmproj-aradegdoc-vlm-2b-f16.gguf
         role: mmproj
-        size_bytes: 668226592
-        sha256: b556f18de1239d806dd91fea86df385d17951a682e6455e5b1e75554c7eb1bf2
       - filename: aradegdoc-vlm-2b-lora-f16.gguf
         role: lora
-        size_bytes: 21837184
-        sha256: 61f3a0abcfd73453395ae7f91afa4645cdab778f361d21833ebd74c166f32426
 
   - id: shelf-pulse-ncnn
     name: ShelfPulse Retail Detector (NCNN)
@@ -157,3 +148,28 @@ models:
         role: param
         size_bytes: 23295
         sha256: 3b9d5ee4734218279bc3a5fe1532341b277a297d5e02dba8d01eed2c50114329
+
+  - id: aravision-yolo11n-doc-seg-ncnn
+    name: AraVision YOLO11n Document Segmentation (NCNN FP16)
+    version: "1.0.0"
+    family: vision
+    format: ncnn
+    target_apps:
+      - aravision-ai
+    hf_repo: tahadhiab/aravision-yolo11n-doc-seg-ncnn
+    hf_revision: 6a210c8635801808ce532893d5ecf003d790a100
+    quant: FP16
+    min_ram_mb: 128
+    context_length: null
+    prompt_template: null
+    license: AGPL-3.0
+    status: verified
+    artifacts:
+      - filename: yolo11n_doc_seg.bin
+        role: bin
+        size_bytes: 5741616
+        sha256: 220e7772f3dbafde73df05e8e9168b5abfa7e71af40bcfb33f70516ca868a109
+      - filename: yolo11n_doc_seg.param
+        role: param
+        size_bytes: 25136
+        sha256: 9c68bf1f3fd07af1adaa5ff3d43562f1d1a1a123674c0a13dbf0feb0f603bd33
