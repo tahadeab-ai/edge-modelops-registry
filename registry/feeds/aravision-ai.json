@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T19:19:03+00:00",
+  "generated_at": "2026-12-20T10:58:48+00:00",
   "app": "aravision-ai",
   "models": [
     {
       "id": "aradegdoc-vlm-2b",
       "name": "AraDegDoc VLM 2B (GGUF + mmproj + LoRA)",
-      "version": "2.0.1",
+      "version": "2.1.1",
       "family": "vlm",
       "format": "gguf",
       "target_apps": [
@@ -14,7 +14,7 @@
         "silent-exec"
       ],
       "hf_repo": "tahadhiab/aradegdoc-vlm-gguf",
-      "hf_revision": "964d55f59da4da8dac36a2a34a0a1e4dae668c7c",
+      "hf_revision": "7a1b42b8c97ae754601c74d399769c3d6dcb81d9",
       "quant": "Q4_K_M / Q8_0 / F16",
       "min_ram_mb": 3072,
       "context_length": 4096,
@@ -25,30 +25,30 @@
         {
           "filename": "aradegdoc-vlm-2b-Q4_K_M.gguf",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/964d55f59da4da8dac36a2a34a0a1e4dae668c7c/aradegdoc-vlm-2b-Q4_K_M.gguf",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/7a1b42b8c97ae754601c74d399769c3d6dcb81d9/aradegdoc-vlm-2b-Q4_K_M.gguf",
           "size_bytes": 1285213152,
           "sha256": "94b1aef6396ac150059938063e679c28d2a1edf11dfe12954912a5cb81ebeb48"
         },
         {
           "filename": "aradegdoc-vlm-2b-Q8_0.gguf",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/964d55f59da4da8dac36a2a34a0a1e4dae668c7c/aradegdoc-vlm-2b-Q8_0.gguf",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/7a1b42b8c97ae754601c74d399769c3d6dcb81d9/aradegdoc-vlm-2b-Q8_0.gguf",
           "size_bytes": 2012015584,
           "sha256": "7ed9a76ae2b8a51ad7e5a50c018fb95062e26438414a8e3a35b1f3e20003af80"
         },
         {
           "filename": "mmproj-aradegdoc-vlm-2b-f16.gguf",
           "role": "mmproj",
-          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/964d55f59da4da8dac36a2a34a0a1e4dae668c7c/mmproj-aradegdoc-vlm-2b-f16.gguf",
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/7a1b42b8c97ae754601c74d399769c3d6dcb81d9/mmproj-aradegdoc-vlm-2b-f16.gguf",
           "size_bytes": 668226592,
           "sha256": "b556f18de1239d806dd91fea86df385d17951a682e6455e5b1e75554c7eb1bf2"
         },
         {
           "filename": "aradegdoc-vlm-2b-lora-f16.gguf",
           "role": "lora",
-          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/964d55f59da4da8dac36a2a34a0a1e4dae668c7c/aradegdoc-vlm-2b-lora-f16.gguf",
-          "size_bytes": 21836800,
-          "sha256": "064b0b3134d0398bb4c3beb0d56c308054596b2f62bc39cdad365bcbc002faed"
+          "download_url": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf/resolve/7a1b42b8c97ae754601c74d399769c3d6dcb81d9/aradegdoc-vlm-2b-lora-f16.gguf",
+          "size_bytes": 21837600,
+          "sha256": "f8b402979d1dd916140e04383c63e2d72b8cf28f5034dfe1946f5a27360d11b3"
         }
       ]
     }

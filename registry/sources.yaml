@@ -23,13 +23,14 @@ models:
 
   - id: aradegdoc-vlm-2b
     name: AraDegDoc VLM 2B (GGUF + mmproj + LoRA)
-    version: "2.0.1"
+    version: "2.1.1"
     family: vlm
     format: gguf
     target_apps:
       - aravision-ai
       - silent-exec
     hf_repo: tahadhiab/aradegdoc-vlm-gguf
+    hf_revision: v2.1.1
     quant: Q4_K_M / Q8_0 / F16
     min_ram_mb: 3072
     context_length: 4096
@@ -39,12 +40,20 @@ models:
     artifacts:
       - filename: aradegdoc-vlm-2b-Q4_K_M.gguf
         role: weights
+        size_bytes: 1285213152
+        sha256: 94b1aef6396ac150059938063e679c28d2a1edf11dfe12954912a5cb81ebeb48
       - filename: aradegdoc-vlm-2b-Q8_0.gguf
         role: weights
+        size_bytes: 2012015584
+        sha256: 7ed9a76ae2b8a51ad7e5a50c018fb95062e26438414a8e3a35b1f3e20003af80
       - filename: mmproj-aradegdoc-vlm-2b-f16.gguf
         role: mmproj
+        size_bytes: 668226592
+        sha256: b556f18de1239d806dd91fea86df385d17951a682e6455e5b1e75554c7eb1bf2
       - filename: aradegdoc-vlm-2b-lora-f16.gguf
         role: lora
+        size_bytes: 21837600
+        sha256: f8b402979d1dd916140e04383c63e2d72b8cf28f5034dfe1946f5a27360d11b3
 
   - id: shelf-pulse-ncnn
     name: ShelfPulse Retail Detector (NCNN)

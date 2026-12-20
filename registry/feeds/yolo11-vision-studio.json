@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T19:19:03+00:00",
+  "generated_at": "2026-12-20T10:58:48+00:00",
   "app": "yolo11-vision-studio",
   "models": [
     {
@@ -14,7 +14,7 @@
         "yolo11-vision-studio"
       ],
       "hf_repo": "tahadhiab/shelf-pulse-ai",
-      "hf_revision": "505ffd1380a485f6ca43ba7429491cfaeadce137",
+      "hf_revision": "5958211674eb980d76dc6dbf12843f0da53bd2a5",
       "quant": "FP16",
       "min_ram_mb": 256,
       "context_length": null,
@@ -25,14 +25,14 @@
         {
           "filename": "model.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/505ffd1380a485f6ca43ba7429491cfaeadce137/model.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/5958211674eb980d76dc6dbf12843f0da53bd2a5/model.ncnn.bin",
           "size_bytes": 5180776,
           "sha256": "18e0f8d1fc7e4835796ad6c0c38da990adf109c6bd5f7b9f75a41012da9ad394"
         },
         {
           "filename": "model.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/505ffd1380a485f6ca43ba7429491cfaeadce137/model.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/shelf-pulse-ai/resolve/5958211674eb980d76dc6dbf12843f0da53bd2a5/model.ncnn.param",
           "size_bytes": 21712,
           "sha256": "de23d8459a0e0b280b33a2ff4e68758f8daa3563960f355cdf6a362908ab53d1"
         }
@@ -48,7 +48,7 @@
         "yolo11-vision-studio"
       ],
       "hf_repo": "tahadhiab/yolo11-ncnn-mobile-suite",
-      "hf_revision": "c64d2166dc23016ae9b1a2cd0b1761632a21da4b",
+      "hf_revision": "79263668a25f7f47abfcd1b6e6546a4d7c24c05f",
       "quant": "FP16",
       "min_ram_mb": 256,
       "context_length": null,
@@ -59,70 +59,70 @@
         {
           "filename": "yolo11n.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n.ncnn.bin",
           "size_bytes": 5249340,
           "sha256": "2e1b06fa4210739a71d0bf3132e2f6560e46281e8e071292f2857b3bda726285"
         },
         {
           "filename": "yolo11n.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n.ncnn.param",
           "size_bytes": 21413,
           "sha256": "3e928cc8b0718835af46d04c01266705c8a430159d0e48739549a873e7294ec1"
         },
         {
           "filename": "yolo11n_seg.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_seg.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_seg.ncnn.bin",
           "size_bytes": 5755248,
           "sha256": "454969047fcc4dd0ff45b9da019cce1ba4b155b15eb281a27816e769528b1aef"
         },
         {
           "filename": "yolo11n_seg.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_seg.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_seg.ncnn.param",
           "size_bytes": 23975,
           "sha256": "89cf2e5c5a27a465341e3f16df83a70507b9ec3e6d61253af756e7b86d4292a2"
         },
         {
           "filename": "yolo11n_pose.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_pose.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_pose.ncnn.bin",
           "size_bytes": 5749984,
           "sha256": "72f7a8f904f5700d92cf0347ee40c4303f0a2a9d0b979d0d9f2df09d6d066fa4"
         },
         {
           "filename": "yolo11n_pose.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_pose.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_pose.ncnn.param",
           "size_bytes": 23306,
           "sha256": "91fe98afa919fb683777bce60ccd2727da942e6ef04d291a4364200e0e2b7f58"
         },
         {
           "filename": "yolo11n_cls.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_cls.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_cls.ncnn.bin",
           "size_bytes": 5626368,
           "sha256": "81b987ba70aac17fd15ebf10d7111516703c9f196507538b67247b1188ced9b1"
         },
         {
           "filename": "yolo11n_cls.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_cls.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_cls.ncnn.param",
           "size_bytes": 9864,
           "sha256": "98dc4119586b2976a269a3b6d7ee0ca19a2b86b899d235045645aaf39aef77cc"
         },
         {
           "filename": "yolo11n_obb.ncnn.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_obb.ncnn.bin",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_obb.ncnn.bin",
           "size_bytes": 5329696,
           "sha256": "5f381f7bf460b9128bc96a4e9393a9dd6da0196cf65d790ce107e74cff6884d6"
         },
         {
           "filename": "yolo11n_obb.ncnn.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/c64d2166dc23016ae9b1a2cd0b1761632a21da4b/yolo11n_obb.ncnn.param",
+          "download_url": "https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite/resolve/79263668a25f7f47abfcd1b6e6546a4d7c24c05f/yolo11n_obb.ncnn.param",
           "size_bytes": 23295,
           "sha256": "3b9d5ee4734218279bc3a5fe1532341b277a297d5e02dba8d01eed2c50114329"
         }
