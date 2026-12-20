@@ -41,19 +41,19 @@ models:
       - filename: aradegdoc-vlm-2b-Q4_K_M.gguf
         role: weights
         size_bytes: 1285213152
-        sha256: 94b1aef6396ac150059938063e679c28d2a1edf11dfe12954912a5cb81ebeb48
+        sha256: 8ff02f88297a98277fcdd1e24de189a2dc4374ab64f7a30d8d6e8e8523de0839
       - filename: aradegdoc-vlm-2b-Q8_0.gguf
         role: weights
         size_bytes: 2012015584
-        sha256: 7ed9a76ae2b8a51ad7e5a50c018fb95062e26438414a8e3a35b1f3e20003af80
+        sha256: f9a2c78718c2ddff6e3718b4db5590aad0edfffaf78aa6b10feead49da883c22
       - filename: mmproj-aradegdoc-vlm-2b-f16.gguf
         role: mmproj
         size_bytes: 668226592
         sha256: b556f18de1239d806dd91fea86df385d17951a682e6455e5b1e75554c7eb1bf2
       - filename: aradegdoc-vlm-2b-lora-f16.gguf
         role: lora
-        size_bytes: 21837600
-        sha256: f8b402979d1dd916140e04383c63e2d72b8cf28f5034dfe1946f5a27360d11b3
+        size_bytes: 21837184
+        sha256: 61f3a0abcfd73453395ae7f91afa4645cdab778f361d21833ebd74c166f32426
 
   - id: shelf-pulse-ncnn
     name: ShelfPulse Retail Detector (NCNN)
