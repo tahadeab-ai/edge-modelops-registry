@@ -157,7 +157,7 @@ models:
     target_apps:
       - aravision-ai
     hf_repo: tahadhiab/aravision-yolo11n-doc-seg-ncnn
-    hf_revision: 6a210c8635801808ce532893d5ecf003d790a100
+    hf_revision: 0ee5d44a4452de4244589879fcf2801fdaee8e12
     quant: FP16
     min_ram_mb: 128
     context_length: null
