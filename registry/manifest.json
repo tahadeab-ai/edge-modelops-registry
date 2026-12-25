@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-20T15:45:12+00:00",
+  "generated_at": "2026-12-25T08:42:32+00:00",
   "models": [
     {
       "id": "ara-reason-qwen3-1.7b-grpo",
@@ -247,14 +247,14 @@
     {
       "id": "aravision-yolo11n-doc-seg-ncnn",
       "name": "AraVision YOLO11n Document Segmentation (NCNN FP16)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "family": "vision",
       "format": "ncnn",
       "target_apps": [
         "aravision-ai"
       ],
       "hf_repo": "tahadhiab/aravision-yolo11n-doc-seg-ncnn",
-      "hf_revision": "0ee5d44a4452de4244589879fcf2801fdaee8e12",
+      "hf_revision": "5b0036a03ec6d6e55cd757765b070c5657e08d21",
       "quant": "FP16",
       "min_ram_mb": 128,
       "context_length": null,
@@ -265,14 +265,14 @@
         {
           "filename": "yolo11n_doc_seg.bin",
           "role": "bin",
-          "download_url": "https://huggingface.co/tahadhiab/aravision-yolo11n-doc-seg-ncnn/resolve/0ee5d44a4452de4244589879fcf2801fdaee8e12/yolo11n_doc_seg.bin",
+          "download_url": "https://huggingface.co/tahadhiab/aravision-yolo11n-doc-seg-ncnn/resolve/5b0036a03ec6d6e55cd757765b070c5657e08d21/yolo11n_doc_seg.bin",
           "size_bytes": 5741616,
-          "sha256": "220e7772f3dbafde73df05e8e9168b5abfa7e71af40bcfb33f70516ca868a109"
+          "sha256": "3ee785329962db6a16d6c86f641650441c7c4a5de78de62dd950cb3dfda5e0a4"
         },
         {
           "filename": "yolo11n_doc_seg.param",
           "role": "param",
-          "download_url": "https://huggingface.co/tahadhiab/aravision-yolo11n-doc-seg-ncnn/resolve/0ee5d44a4452de4244589879fcf2801fdaee8e12/yolo11n_doc_seg.param",
+          "download_url": "https://huggingface.co/tahadhiab/aravision-yolo11n-doc-seg-ncnn/resolve/5b0036a03ec6d6e55cd757765b070c5657e08d21/yolo11n_doc_seg.param",
           "size_bytes": 25136,
           "sha256": "9c68bf1f3fd07af1adaa5ff3d43562f1d1a1a123674c0a13dbf0feb0f603bd33"
         }
