@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T06:51:33+00:00",
+  "generated_at": "2027-01-01T06:59:55+00:00",
   "models": [
     {
       "id": "ara-reason-qwen3-1.7b-grpo",
@@ -247,7 +247,7 @@
     {
       "id": "aravision-yolo11n-doc-seg-ncnn",
       "name": "AraVision YOLO11n Document Segmentation (NCNN FP16)",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "family": "vision",
       "format": "ncnn",
       "target_apps": [

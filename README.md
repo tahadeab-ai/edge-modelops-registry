@@ -24,7 +24,7 @@ flowchart LR
 | `shelf-pulse-ncnn` | `2.4.0` | `vision` | `ncnn` | `model.ncnn.bin` (4.94 MB), `model.ncnn.param` (21.2 KB) | `shelf-pulse-ai`, `yolo11-vision-studio` | [tahadhiab/shelf-pulse-ai](https://huggingface.co/tahadhiab/shelf-pulse-ai) |
 | `velopath-road-damage-yolo11` | `1.1.1` | `vision` | `tflite` | `road_damage_yolo11n_float16.tflite` (3.10 MB), `yolo11n_int8.tflite` (3.02 MB) | `ai-road-damage-detection` | [tahadhiab/velopath-road-damage-yolo11](https://huggingface.co/tahadhiab/velopath-road-damage-yolo11) |
 | `yolo11-ncnn-mobile-suite` | `1.0.0` | `vision` | `ncnn` | 5 task pairs (Detect / Seg / Pose / Cls / OBB `.bin` + `.param`) | `yolo11-vision-studio` | [tahadhiab/yolo11-ncnn-mobile-suite](https://huggingface.co/tahadhiab/yolo11-ncnn-mobile-suite) |
-| `aravision-yolo11n-doc-seg-ncnn` | `1.0.0` | `vision` | `ncnn` | `yolo11n_doc_seg.bin` (5.48 MB), `yolo11n_doc_seg.param` (24.5 KB) | `aravision-ai` | [tahadhiab/aravision-yolo11n-doc-seg-ncnn](https://huggingface.co/tahadhiab/aravision-yolo11n-doc-seg-ncnn) |
+| `aravision-yolo11n-doc-seg-ncnn` | `1.1.0` | `vision` | `ncnn` | `yolo11n_doc_seg.bin` (5.48 MB), `yolo11n_doc_seg.param` (24.5 KB) | `aravision-ai` | [tahadhiab/aravision-yolo11n-doc-seg-ncnn](https://huggingface.co/tahadhiab/aravision-yolo11n-doc-seg-ncnn) |
 | `hasm-decision-mobile` | `1.0.0` | `llm` | `onnx` | `model_fp32.onnx` (520.6 MB), `head_weights.safetensors` (6.76 MB) | `hasm-decision` | [tahadhiab/hasm-decision-mobile](https://huggingface.co/tahadhiab/hasm-decision-mobile) |
 | `hasm-decision-core` | `1.0.0` | `llm` | `onnx` | `model_fp32.onnx` (1.20 GB), `head_weights.safetensors` (57.1 MB) | `hasm-decision` | [tahadhiab/hasm-decision-core](https://huggingface.co/tahadhiab/hasm-decision-core) |
 
