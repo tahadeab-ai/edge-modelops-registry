@@ -23,7 +23,7 @@ models:
 
   - id: aradegdoc-vlm-2b
     name: AraDegDoc VLM 2B (GGUF + mmproj + LoRA)
-    version: "2.0.1"
+    version: "2.1.1"
     family: vlm
     format: gguf
     target_apps:
@@ -75,7 +75,7 @@ models:
     target_apps:
       - ai-road-damage-detection
     hf_repo: tahadhiab/velopath-road-damage-yolo11
-    hf_revision: 9ebfed3cd2daaa7808031113275c8cc0bc27284b
+    hf_revision: 3dcc0bf64fdc640f407ccdca1a2823a44c22ead8
     quant: FP16 / INT8
     min_ram_mb: 128
     context_length: null
@@ -100,7 +100,7 @@ models:
     target_apps:
       - yolo11-vision-studio
     hf_repo: tahadhiab/yolo11-ncnn-mobile-suite
-    hf_revision: c64d2166dc23016ae9b1a2cd0b1761632a21da4b
+    hf_revision: 26875f8a2b4ae20510c45615c8f460d8748a7df2
     quant: FP16
     min_ram_mb: 256
     context_length: null
@@ -157,7 +157,7 @@ models:
     target_apps:
       - aravision-ai
     hf_repo: tahadhiab/aravision-yolo11n-doc-seg-ncnn
-    hf_revision: 0ee5d44a4452de4244589879fcf2801fdaee8e12
+    hf_revision: eb1a599f378a0380499c810806f36fd9a6c1b920
     quant: FP16
     min_ram_mb: 128
     context_length: null
@@ -173,3 +173,45 @@ models:
         role: param
         size_bytes: 25136
         sha256: 9c68bf1f3fd07af1adaa5ff3d43562f1d1a1a123674c0a13dbf0feb0f603bd33
+
+  - id: hasm-decision-mobile
+    name: Hasm Decision Mobile (ONNX FP32 + Calibration Head)
+    version: "1.0.0"
+    family: llm
+    format: onnx
+    target_apps:
+      - hasm-decision
+    hf_repo: tahadhiab/hasm-decision-mobile
+    hf_revision: 8f873ec3dc4e592bfed37d08864631a19acf2201
+    quant: FP32
+    min_ram_mb: 1024
+    context_length: 512
+    prompt_template: null
+    license: Apache-2.0
+    status: verified
+    artifacts:
+      - filename: model_fp32.onnx
+        role: weights
+      - filename: head_weights.safetensors
+        role: weights
+
+  - id: hasm-decision-core
+    name: Hasm Decision Core (ONNX FP32 + Calibration Head)
+    version: "1.0.0"
+    family: llm
+    format: onnx
+    target_apps:
+      - hasm-decision
+    hf_repo: tahadhiab/hasm-decision-core
+    hf_revision: 064d8d6111b73506e6041912440d7436aade0ff5
+    quant: FP32
+    min_ram_mb: 2048
+    context_length: 512
+    prompt_template: null
+    license: Apache-2.0
+    status: verified
+    artifacts:
+      - filename: model_fp32.onnx
+        role: weights
+      - filename: head_weights.safetensors
+        role: weights
