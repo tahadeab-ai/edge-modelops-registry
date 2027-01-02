@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T06:59:55+00:00",
+  "generated_at": "2027-01-02T09:45:56+00:00",
   "app": "hasm-decision",
   "models": [
     {
@@ -13,7 +13,7 @@
         "hasm-decision"
       ],
       "hf_repo": "tahadhiab/hasm-decision-mobile",
-      "hf_revision": "8f873ec3dc4e592bfed37d08864631a19acf2201",
+      "hf_revision": "47d8a165aabdf66877b77fadd7c7ae6dbe5cd711",
       "quant": "FP32",
       "min_ram_mb": 1024,
       "context_length": 512,
@@ -24,14 +24,14 @@
         {
           "filename": "model_fp32.onnx",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-mobile/resolve/8f873ec3dc4e592bfed37d08864631a19acf2201/model_fp32.onnx",
+          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-mobile/resolve/47d8a165aabdf66877b77fadd7c7ae6dbe5cd711/model_fp32.onnx",
           "size_bytes": 545925120,
           "sha256": "0f405adaae9551bbf8b291178a0b6fc0291d9c74fdbe295bb75288e15dc99b4a"
         },
         {
           "filename": "head_weights.safetensors",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-mobile/resolve/8f873ec3dc4e592bfed37d08864631a19acf2201/head_weights.safetensors",
+          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-mobile/resolve/47d8a165aabdf66877b77fadd7c7ae6dbe5cd711/head_weights.safetensors",
           "size_bytes": 7084332,
           "sha256": "8b70d15365199098b3952814208a5f94ea0901dd67e462eb14e73b9d96349d29"
         }
@@ -47,7 +47,7 @@
         "hasm-decision"
       ],
       "hf_repo": "tahadhiab/hasm-decision-core",
-      "hf_revision": "064d8d6111b73506e6041912440d7436aade0ff5",
+      "hf_revision": "2d6e47376f706c622060d800eefef076ce0c9c1b",
       "quant": "FP32",
       "min_ram_mb": 2048,
       "context_length": 512,
@@ -58,14 +58,14 @@
         {
           "filename": "model_fp32.onnx",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-core/resolve/064d8d6111b73506e6041912440d7436aade0ff5/model_fp32.onnx",
+          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-core/resolve/2d6e47376f706c622060d800eefef076ce0c9c1b/model_fp32.onnx",
           "size_bytes": 1287518518,
           "sha256": "461f7513e3f6c9b6494d08b4116c079195f1c93003e0b67fef5a413dc8fa8852"
         },
         {
           "filename": "head_weights.safetensors",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-core/resolve/064d8d6111b73506e6041912440d7436aade0ff5/head_weights.safetensors",
+          "download_url": "https://huggingface.co/tahadhiab/hasm-decision-core/resolve/2d6e47376f706c622060d800eefef076ce0c9c1b/head_weights.safetensors",
           "size_bytes": 59880768,
           "sha256": "15bd8a259654f02d287092557f55d3b8910f59a97263824665e808eec951e560"
         }

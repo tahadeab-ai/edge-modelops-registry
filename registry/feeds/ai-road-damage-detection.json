@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T06:59:55+00:00",
+  "generated_at": "2027-01-02T09:45:56+00:00",
   "app": "ai-road-damage-detection",
   "models": [
     {
@@ -13,7 +13,7 @@
         "ai-road-damage-detection"
       ],
       "hf_repo": "tahadhiab/velopath-road-damage-yolo11",
-      "hf_revision": "3dcc0bf64fdc640f407ccdca1a2823a44c22ead8",
+      "hf_revision": "1235dea8860be58c42551856458e33169195ac7e",
       "quant": "FP16 / INT8",
       "min_ram_mb": 128,
       "context_length": null,
@@ -24,14 +24,14 @@
         {
           "filename": "road_damage_yolo11n_float16.tflite",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/3dcc0bf64fdc640f407ccdca1a2823a44c22ead8/road_damage_yolo11n_float16.tflite",
+          "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/1235dea8860be58c42551856458e33169195ac7e/road_damage_yolo11n_float16.tflite",
           "size_bytes": 3253707,
           "sha256": "bd6b503facc461b230096a20efd60cabb71a3c1361f6d80e1c640f17a8fea805"
         },
         {
           "filename": "yolo11n_int8.tflite",
           "role": "weights",
-          "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/3dcc0bf64fdc640f407ccdca1a2823a44c22ead8/yolo11n_int8.tflite",
+          "download_url": "https://huggingface.co/tahadhiab/velopath-road-damage-yolo11/resolve/1235dea8860be58c42551856458e33169195ac7e/yolo11n_int8.tflite",
           "size_bytes": 3169867,
           "sha256": "c9e96a6c569aa28116ebd639bd7aa2d21f7239d84e74a717e3a0c08996a23595"
         }

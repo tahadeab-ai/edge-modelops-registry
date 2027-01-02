@@ -19,7 +19,7 @@ flowchart LR
 
 | ID | Version | Family | Format | Artifacts & Sizes | Target Apps | HF Repo |
 |---|---|---|---|---|---|---|
-| `ara-reason-qwen3-1.7b-grpo` | `1.1.0` | `llm` | `gguf` | `Q4_K_M` (1.03 GB), `Q8_0` (1.71 GB) | `silent-exec` | [tahadhiab/ara-reason-qwen3-1.7b-grpo](https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo) |
+| `ara-reason-qwen3-1.7b-grpo` | `2.0.0` | `llm` | `gguf` | `Q4_K_M` (1.03 GB), `Q8_0` (1.71 GB) | `silent-exec` | [tahadhiab/ara-reason-qwen3-1.7b-grpo](https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo) |
 | `aradegdoc-vlm-2b` | `2.1.1` | `vlm` | `gguf` | `Q4_K_M` (1.20 GB), `Q8_0` (1.87 GB), `mmproj` (637.3 MB), `lora` (20.8 MB) | `aravision-ai`, `silent-exec` | [tahadhiab/aradegdoc-vlm-gguf](https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf) |
 | `shelf-pulse-ncnn` | `2.4.0` | `vision` | `ncnn` | `model.ncnn.bin` (4.94 MB), `model.ncnn.param` (21.2 KB) | `shelf-pulse-ai`, `yolo11-vision-studio` | [tahadhiab/shelf-pulse-ai](https://huggingface.co/tahadhiab/shelf-pulse-ai) |
 | `velopath-road-damage-yolo11` | `1.1.1` | `vision` | `tflite` | `road_damage_yolo11n_float16.tflite` (3.10 MB), `yolo11n_int8.tflite` (3.02 MB) | `ai-road-damage-detection` | [tahadhiab/velopath-road-damage-yolo11](https://huggingface.co/tahadhiab/velopath-road-damage-yolo11) |
